@@ -9,7 +9,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
 ---
-
+LIVE DEMO- https://rag-ai-assistant.streamlit.app/
 ## ✨ Features
 
 | Feature | Description |
